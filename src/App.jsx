@@ -2,6 +2,8 @@
 import { Routes, Route, Link } from 'react-router-dom'
 import Home from './Components/Home'
 import Paragraph from './Components/Paragraph'
+import Title from './Components/Title'
+import ManyComponets from './Components/ManyComponets'
 
 
 function App() {
@@ -11,6 +13,8 @@ function App() {
       
       <Home/>
       <Paragraph/>
+      <Title/>
+      <ManyComponets/>
     </div>
   )
 }
